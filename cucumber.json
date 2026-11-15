@@ -10,7 +10,7 @@
     "publishQuiet": true,
     "dryRun": false,
     "timeout": 30000,
-    "parallel": 2,
+    "parallel": 1,
     "require": [
       "src/test/steps/**/*.ts",
       "src/test/hooks/**/*.ts"
